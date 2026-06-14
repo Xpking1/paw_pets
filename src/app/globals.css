@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-medical-blue: #1E88E5;
+  --color-medical-blue-hover: #1565C0;
+  --color-pet-green: #43A047;
+  --color-pet-green-hover: #2E7D32;
+  --color-light-gray: #F5F7FA;
+  --color-dark-gray: #263238;
+  
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #263238;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  scroll-behavior: smooth;
+}
